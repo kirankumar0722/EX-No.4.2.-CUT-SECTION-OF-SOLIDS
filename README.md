@@ -42,9 +42,12 @@ To create the solid model from given drawing and section the solid model
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="1920" height="1028" alt="Screenshot 2026-11-29 195621" src="https://github.com/user-attachments/assets/1ac09a7b-1529-425a-a1c1-8c2fdab14149" />
 
 
 ## RESULT:
+<img width="1920" height="1028" alt="Screenshot 2026-11-29 195459" src="https://github.com/user-attachments/assets/39098377-c505-4ee2-948d-2b0192f07216" />
+
 Thus, the cut section for solid model is created.
 
 
